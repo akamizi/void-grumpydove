@@ -1,6 +1,6 @@
 # Template file for 'grumpydove'
 pkgname=grumpydove
-version=1.0.0rc24
+version=1.0.0rc25
 revision=1
 archs="x86_64*"
 wrksrc=grumpydove
@@ -18,7 +18,7 @@ _tag=${version/alpha/-alpha}
 _tag=${_tag/beta/-beta}
 _tag=${_tag/rc/-rc}
 distfiles="${homepage}/archive/v${_tag}.tar.gz>grumpydove-${version}.tar.gz"
-checksum=1d119b84b27254c3ebcd5dce7c5ec7340b37927e9ad2e2655b7623d4def78e6f
+checksum=61b55e35d5b3747135a65e6893a158b2b8ab2f4bd653a63ffd25cee5c8549f3b
 nocross=yes
 
 do_build() {
